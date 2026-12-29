@@ -1,0 +1,29 @@
+{
+  "name": "titan-yard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/logos.mjs && npx @tailwindcss/cli -i static/css/input.css -o static/css/styles.css --minify && node scripts/export.mjs && python -m flask --app app export-static",
+    "dev": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs",
+    "setup:local": "php bin/setup.php",
+    "dev:app": "node bin/dev.mjs",
+    "db:migrate": "php bin/database.php migrate",
+    "db:seed": "php bin/database.php seed",
+    "db:configure": "php bin/database.php configure-app",
+    "test:db": "php tests/database.php",
+    "test:staff": "node tests/staff-integration.mjs",
+    "staff:first-owner": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File bin/first-owner.ps1",
+    "check:php": "node bin/check-php.mjs",
+    "test:runtime": "node --test tests/runtime.test.mjs",
+    "watch:css": "npx @tailwindcss/cli -i static/css/input.css -o static/css/styles.css --watch",
+    "test": "node scripts/check.mjs"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.0",
+    "lucide-static": "^0.468.0",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.1.0"
+  }
+}

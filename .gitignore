@@ -1,0 +1,44 @@
+node_modules/
+__pycache__/
+.venv/
+dist/
+.playwright-mcp/
+docs/screenshots/
+assets/images/originals/
+server/config/local.php
+server/config/database.php
+storage/
+.env
+.env.*
+!.env.example
+
+# Private credentials and local environment files
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc
+.pypirc
+
+# Python caches and virtual environments
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+venv/
+env/
+
+# Logs, temporary files, and editor settings
+*.log
+*.tmp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+coverage/
+.coverage
+htmlcov/
+
+# Local project archives
+*.zip

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" data-site-mode="{{ site_mode }}"
+      data-contact-url="{{ url_for('contact') }}"
+      data-preview-catalog-url="{{ url_for('static', filename='js/demo-catalog.json') }}"
+      data-plans-url="{{ url_for('plans') }}"
+      data-settings-url="{{ url_for('settings') }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <title>{{ title }}</title>
+  <meta name="description" content="{{ description }}">
+  <meta property="og:title" content="{{ title }}">
+  <meta property="og:description" content="{{ description }}">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="{{ url_for('static', filename='assets/images/hero-1280.webp') }}">
+  <meta property="og:image:alt" content="Titan Yard concept: an athlete training in an industrial gym">
+  <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='assets/logos/favicon.svg') }}">
+  <link rel="preload" href="{{ url_for('static', filename='assets/fonts/barlow-condensed.woff2') }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ url_for('static', filename='assets/fonts/manrope.woff2') }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+  <script type="module" src="{{ url_for('static', filename='js/main.js') }}"></script>
+  <script type="module" src="{{ url_for('static', filename='js/animations.js') }}"></script>
+  {% if active_page in ('index', 'membership') %}
+  <script type="module" src="{{ url_for('static', filename='js/membership.js') }}"></script>
+  {% elif active_page == 'contact' %}
+  <script type="module" src="{{ url_for('static', filename='js/contact.js') }}"></script>
+  {% endif %}
+</head>
+<body>
+  {% include "_header.html" %}
+  <main id="main">{% block content %}{% endblock %}</main>
+  {% include "_footer.html" %}
+</body>
+</html>

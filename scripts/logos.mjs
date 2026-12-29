@@ -1,0 +1,10 @@
+import { writeFile, mkdir } from 'node:fs/promises';
+const mark='<path d="M2 5h52v11H34v13l13-13h15L35 44v17H22V44L0 22h15l7 7V16H2z"/>';
+const glyphs={T:'M0 0H20V6H13V32H7V6H0Z',I:'M2 0H9V32H2Z',A:'M0 32L7 0H16L23 32H16L15 25H8L7 32ZM9 19H14L11.5 8Z',N:'M0 32V0H7L17 19V0H24V32H17L7 13V32Z',Y:'M0 0H8L13 12L18 0H26L17 21V32H9V21Z',R:'M0 0H15L22 7V17L16 22L24 32H15L8 22H7V32H0ZM7 6V16H14L15 14V8L13 6Z',D:'M0 0H15L23 8V24L15 32H0ZM7 6V26H12L16 22V10L12 6Z'};
+const widths={T:20,I:11,A:23,N:24,Y:26,R:24,D:23};
+let x=83;
+const word=[...'TITAN YARD'].map(c=>{if(c===' '){x+=13;return '';}const path=`<path transform="translate(${x} 16)" d="${glyphs[c]}" fill-rule="evenodd"/>`;x+=widths[c]+4;return path;}).join('');
+await mkdir('static/assets/logos',{recursive:true});
+for(const [name,color] of [['dark','#FFFFFF'],['light','#111111']])await writeFile(`static/assets/logos/titan-yard-${name}.svg`,`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${x} 66" role="img" aria-label="Titan Yard"><g fill="#F05A28">${mark}</g><g fill="${color}">${word}</g></svg>`);
+await writeFile('static/assets/logos/monogram.svg',`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 66"><g fill="#F05A28">${mark}</g></svg>`);
+await writeFile('static/assets/logos/favicon.svg',`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80"><rect width="80" height="80" rx="5" fill="#111"/><g transform="translate(9 8)" fill="#F05A28">${mark}</g></svg>`);

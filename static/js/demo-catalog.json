@@ -1,0 +1,222 @@
+{
+  "settings": {
+    "address": null,
+    "email": null,
+    "phone": null,
+    "hours": null,
+    "currency": "USD",
+    "locale": "en-US",
+    "demo": true,
+    "timezone": "UTC"
+  },
+  "plans": [
+    {
+      "id": "foundation",
+      "name": "Foundation",
+      "number": "01",
+      "description": "Build your starting point.",
+      "features": [
+        "Gym floor access",
+        "Strength & cardio equipment",
+        "Introductory gym orientation"
+      ],
+      "excluded": [
+        "Group training",
+        "Personal coaching"
+      ],
+      "monthlyMinor": 3900,
+      "annualMinor": 39000,
+      "currency": "USD",
+      "minorUnit": 2,
+      "recommended": false,
+      "comparison": [
+        {
+          "id": "gym-floor",
+          "label": "Gym floor & equipment",
+          "value": "Included",
+          "order": 1
+        },
+        {
+          "id": "orientation",
+          "label": "Gym orientation",
+          "value": "Included",
+          "order": 2
+        },
+        {
+          "id": "group-training",
+          "label": "Group training",
+          "value": null,
+          "order": 3
+        },
+        {
+          "id": "functional-training",
+          "label": "Functional training",
+          "value": null,
+          "order": 4
+        },
+        {
+          "id": "check-in",
+          "label": "Progress check-in",
+          "value": null,
+          "order": 5
+        },
+        {
+          "id": "coaching",
+          "label": "Personal coaching",
+          "value": null,
+          "order": 6
+        },
+        {
+          "id": "programme",
+          "label": "Personal programme",
+          "value": null,
+          "order": 7
+        },
+        {
+          "id": "goal-review",
+          "label": "Goal review",
+          "value": null,
+          "order": 8
+        }
+      ]
+    },
+    {
+      "id": "performance",
+      "name": "Performance",
+      "number": "02",
+      "description": "Find your next level.",
+      "features": [
+        "Everything in Foundation",
+        "Group training sessions",
+        "Functional training access",
+        "Monthly progress check-in"
+      ],
+      "excluded": [
+        "One-to-one coaching sessions"
+      ],
+      "monthlyMinor": 6900,
+      "annualMinor": 69000,
+      "currency": "USD",
+      "minorUnit": 2,
+      "recommended": true,
+      "comparison": [
+        {
+          "id": "gym-floor",
+          "label": "Gym floor & equipment",
+          "value": "Included",
+          "order": 1
+        },
+        {
+          "id": "orientation",
+          "label": "Gym orientation",
+          "value": "Included",
+          "order": 2
+        },
+        {
+          "id": "group-training",
+          "label": "Group training",
+          "value": "Included",
+          "order": 3
+        },
+        {
+          "id": "functional-training",
+          "label": "Functional training",
+          "value": "Included",
+          "order": 4
+        },
+        {
+          "id": "check-in",
+          "label": "Progress check-in",
+          "value": "Monthly",
+          "order": 5
+        },
+        {
+          "id": "coaching",
+          "label": "Personal coaching",
+          "value": null,
+          "order": 6
+        },
+        {
+          "id": "programme",
+          "label": "Personal programme",
+          "value": null,
+          "order": 7
+        },
+        {
+          "id": "goal-review",
+          "label": "Goal review",
+          "value": null,
+          "order": 8
+        }
+      ]
+    },
+    {
+      "id": "elite",
+      "name": "Elite",
+      "number": "03",
+      "description": "Make every session count.",
+      "features": [
+        "Everything in Performance",
+        "Two coaching sessions / month",
+        "Personal training programme",
+        "Quarterly goal review"
+      ],
+      "excluded": [],
+      "monthlyMinor": 10900,
+      "annualMinor": 109000,
+      "currency": "USD",
+      "minorUnit": 2,
+      "recommended": false,
+      "comparison": [
+        {
+          "id": "gym-floor",
+          "label": "Gym floor & equipment",
+          "value": "Included",
+          "order": 1
+        },
+        {
+          "id": "orientation",
+          "label": "Gym orientation",
+          "value": "Included",
+          "order": 2
+        },
+        {
+          "id": "group-training",
+          "label": "Group training",
+          "value": "Included",
+          "order": 3
+        },
+        {
+          "id": "functional-training",
+          "label": "Functional training",
+          "value": "Included",
+          "order": 4
+        },
+        {
+          "id": "check-in",
+          "label": "Progress check-in",
+          "value": "Monthly",
+          "order": 5
+        },
+        {
+          "id": "coaching",
+          "label": "Personal coaching",
+          "value": "2 sessions / month",
+          "order": 6
+        },
+        {
+          "id": "programme",
+          "label": "Personal programme",
+          "value": "Included",
+          "order": 7
+        },
+        {
+          "id": "goal-review",
+          "label": "Goal review",
+          "value": "Quarterly",
+          "order": 8
+        }
+      ]
+    }
+  ]
+}
